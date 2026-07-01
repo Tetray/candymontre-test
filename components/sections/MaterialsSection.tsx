@@ -1,30 +1,26 @@
 export default function MaterialsSection() {
   return (
-    <section className="min-h-screen bg-[#f4f0e8] text-[#171411] flex items-center justify-center px-6">
-      <div className="max-w-4xl mx-auto text-center">
-        <p className="text-sm uppercase tracking-[0.35em] mb-10 opacity-60">
-          Atmosphere
-        </p>
+    <section className="flex min-h-screen w-full flex-col items-center justify-center gap-8 bg-[#0B0B0B] px-6 py-24 text-center text-[#F5F5F2]">
+      <p className="text-xs uppercase tracking-[0.35em] opacity-50 md:text-sm">
+        01 — Materials
+      </p>
 
-        <h2 className="text-4xl md:text-6xl font-light tracking-tight mb-10">
-          The watch is not introduced.
-          <br />
-          It appears.
-        </h2>
+      <h2 className="max-w-3xl text-4xl font-light leading-tight tracking-tight md:text-6xl">
+        Six studies in restraint.
+      </h2>
 
-        <p className="text-lg md:text-2xl leading-relaxed font-light max-w-2xl mx-auto opacity-80">
-          A quiet object. A precise machine. A small architectural body made to
-          live on the hand.
-        </p>
+      <p className="max-w-xl text-base font-light leading-relaxed opacity-70 md:text-lg">
+        Ceramic, rubber, gold — each surface considered on its own terms
+        before it becomes part of a whole.
+      </p>
 
-        <div className="mt-16 grid grid-cols-2 md:grid-cols-6 gap-4 text-sm uppercase tracking-[0.22em] opacity-60">
-          <span>ceramic</span>
-          <span>rubber</span>
-          <span>gold</span>
-          <span>tourbillon</span>
-          <span>silence</span>
-          <span>tension</span>
-        </div>
+      <div className="mt-6 flex flex-wrap items-center justify-center gap-6">
+        <span className="h-10 w-10 animate-[float-soft_6s_ease-in-out_infinite] rounded-full border border-[#F5F5F2]/20 [animation-delay:0s]" />
+        <span className="h-16 w-16 animate-[float-soft_6s_ease-in-out_infinite] rounded-full border border-[#F5F5F2]/25 [animation-delay:0.3s]" />
+        <span className="h-8 w-8 animate-[float-soft_6s_ease-in-out_infinite] rounded-full border border-[#F5F5F2]/15 [animation-delay:0.6s]" />
+        <span className="h-14 w-14 animate-[float-soft_6s_ease-in-out_infinite] rounded-full border border-[#F5F5F2]/30 [animation-delay:0.9s]" />
+        <span className="h-9 w-9 animate-[float-soft_6s_ease-in-out_infinite] rounded-full border border-[#F5F5F2]/20 [animation-delay:1.2s]" />
+        <span className="h-12 w-12 animate-[float-soft_6s_ease-in-out_infinite] rounded-full border border-[#F5F5F2]/25 [animation-delay:1.5s]" />
       </div>
     </section>
   );
