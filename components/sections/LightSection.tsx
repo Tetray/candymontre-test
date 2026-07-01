@@ -1,4 +1,4 @@
-export default function CinematicReveal() {
+export default function LightSection() {
   return (
     <section
       style={{

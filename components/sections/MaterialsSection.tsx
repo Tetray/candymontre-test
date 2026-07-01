@@ -1,4 +1,4 @@
-export default function AtmosphereSection() {
+export default function MaterialsSection() {
   return (
     <section className="min-h-screen bg-[#f4f0e8] text-[#171411] flex items-center justify-center px-6">
       <div className="max-w-4xl mx-auto text-center">

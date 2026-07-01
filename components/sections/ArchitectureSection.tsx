@@ -1,4 +1,4 @@
-export default function ProductStatement() {
+export default function ArchitectureSection() {
   return (
     <section
       style={{
