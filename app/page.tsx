@@ -1,7 +1,7 @@
-import Hero from "@/components/Hero";
-import AtmosphereSection from "@/components/AtmosphereSection";
-import CinematicReveal from "@/components/CinematicReveal";
-import ProductStatement from "@/components/ProductStatement";
+import Hero from "@/components/sections/Hero";
+import AtmosphereSection from "@/components/sections/AtmosphereSection";
+import CinematicReveal from "@/components/sections/CinematicReveal";
+import ProductStatement from "@/components/sections/ProductStatement";
 
 export default function Home() {
   return (
